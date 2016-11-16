@@ -24,6 +24,8 @@ Répartition en 2 groupes :
 
 - Dimitri : Gestion impression des favoris (style PRINT CSS), rédaction wiki (ReadMe)
 
+--> MERGING DE TOUTES LES BRANCHES DE CHACUN
+
 # Communication
 
 Mise en place d'un github pour les échanges ainsi qu'un slack afin de pouvoir échanger.
