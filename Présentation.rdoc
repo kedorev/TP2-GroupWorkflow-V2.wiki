@@ -7,17 +7,29 @@ Yannig
 Dimitri
 Maxime
 
-= Thème :
+= Thème
 
 Utilisation d'une API pour charger des informations de film.
 
+= Utilisation
+
+1. Taper au moins 3 lettres pour afficher l'auto-complétion des films
+
+2. Taper la touche "Entrée" ou cliquer sur le bouton "Search" pour rechercher les infos du film
+
+3. Ajouter un favoris en cliquant sur "Mes favoris"
+
+4. Imprimer votre liste de favoris en cliquant sur le bouton "Imprimer"
+
 = Api et template utilisé
 
-Lien de l'api utilisé : https://www.omdbapi.com/
+Lien de l'api utilisé : https://www.omdbapi.com/ pour la récupération des films
 
-Utilisation de bootstrap pour faciliter le responsive.
+Utilisation de bootstrap pour faciliter le responsive, dans un premier temps, puis utilisation des flex-box (à partir du Jour 2)
 
-Utilisation d'Ajax et JQuery.
+Utilisation JQuery (dont Ajax)
+
+Utilisation JQuery UI (pour l’auto-complétion)
 
 = TODO :
 
