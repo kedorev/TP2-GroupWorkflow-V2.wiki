@@ -18,7 +18,7 @@ Répartition en 2 groupes :
 
 - Yannig : Gestion des films favoris
 
-- Maxime : Gestion localStorage pour la gestion de l'utilisateur
+- Maxime : Gestion localStorage pour la gestion de l'utilisateur, variables locales dans un fichier json
 
 - Angie : Finition design CSS
 
