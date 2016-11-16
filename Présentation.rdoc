@@ -2,9 +2,9 @@
 
 Realisé par :
 
-Angeles
-Yannig
-Dimitri
+Angeles,
+Yannig,
+Dimitri,
 Maxime
 
 = Thème
