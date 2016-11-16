@@ -1,0 +1,35 @@
+# Workflow
+
+## Jour 1
+
+Répartition en 2 groupes :
+
+- Angeles et Maxime : mise en place des éléments liés au thème/recherche ( HTML / CSS / Bootstrap )
+
+- Yannig et Dimitri : recherche et l'étude de l'API. ( JQuery et API )
+
+## Jour 2
+
+- Yannig et Dimitri : auto-complétion JQuery UI sur barre de recherche
+
+- Angie et Maxime : Redesign CSS (tests Sass et Less), Passage Markup Bootstrap à un Markup plus Flex-Box
+
+## Jour 3
+
+- Yannig : Gestion des films favoris
+
+- Maxime : Gestion localStorage pour la gestion de l'utilisateur
+
+- Angie : Finition design CSS
+
+- Dimitri : Gestion impression des favoris (style PRINT CSS), rédaction wiki (ReadMe)
+
+# Communication
+
+Mise en place d'un github pour les échanges ainsi qu'un slack afin de pouvoir échanger.
+
+# Versionning
+
+Création d'un premier projet [V1](https://github.com/kedorev/TP2-GroupWorkflow)
+
+Puis, basculement sur ce repository en V2
