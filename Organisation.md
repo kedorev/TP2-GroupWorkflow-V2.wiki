@@ -32,4 +32,4 @@ Mise en place d'un github pour les échanges ainsi qu'un slack afin de pouvoir �
 
 Création d'un premier projet [V1](https://github.com/kedorev/TP2-GroupWorkflow)
 
-Puis, basculement sur ce repository en V2
+Puis, basculement sur ce repository en V2 avec gestion de différentes branches en fonction des tâches de chacun
