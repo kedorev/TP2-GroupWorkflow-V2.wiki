@@ -21,6 +21,8 @@ Utilisation d'une API pour charger des informations de film.
 
 4. Imprimer votre liste de favoris en cliquant sur le bouton "Imprimer"
 
+NB : Navigateur recommandé pour une navigation optimale : Google Chrome (v.53)
+
 = Api et template utilisé
 
 Lien de l'api utilisé : https://www.omdbapi.com/ pour la récupération des films
