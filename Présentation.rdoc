@@ -45,7 +45,5 @@ https://codepen.io/dgca/pen/QExbKN
 
 = TODO :
 
-* Revoir le positionnement pour les écrans de petites tailles.
-* Animation sur la navbar
-* Redesign de la partie connexion
-*
+* Revoir le positionnement pour les écrans de taille moyenne
+* Gestion des suppression de favoris : pas eu le temps de terminé, trop long
