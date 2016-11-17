@@ -28,11 +28,15 @@ Répartition en 2 groupes :
 
 ## Jour 4
 
-- 
+- Prise en compte des retours utilisateurs (UX, UI)
+
+--> Création Trello pour voir les issues à traiter et pour le partage des tâches
 
 # Communication
 
 Mise en place d'un github pour les échanges ainsi qu'un slack afin de pouvoir échanger.
+
+Mise en place d'un trello pour la répartition des tâches
 
 # Versionning
 
