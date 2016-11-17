@@ -35,6 +35,12 @@ Utilisation de Sass et Less (en fonction des personnes)
 
 Stockage de variables en local avec ((*localStorage*))
 
+= Sources
+
+https://codepen.io/mixchex/pen/BjJxpR
+
+https://codepen.io/dgca/pen/QExbKN
+
 = TODO :
 
 * Revoir le positionnement pour les écrans de petites tailles.
