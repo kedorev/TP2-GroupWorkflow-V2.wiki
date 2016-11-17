@@ -35,7 +35,7 @@ Utilisation de Sass et Less (en fonction des personnes)
 
 Stockage de variables en local avec ((*localStorage*))
 
-= Sources
+= Snippets
 
 https://codepen.io/mixchex/pen/BjJxpR
 
