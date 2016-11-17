@@ -7,9 +7,23 @@ Yannig,
 Dimitri,
 Maxime
 
-= Thème
+== Dernière version stable : ((*master*))
+
+= Thème et fonctionnaliéts
 
 Utilisation d'une API pour charger des informations de film.
+
+- Regroupement d'un grand nombre de films
+
+- Design sobre et moderne
+
+- Recherche simple et pratique avec auto-complétion
+
+- Ajouter des films en favoris (durant une session de recherche)
+
+- Possibilité d'imprimer votre liste de films favoris (titres seulement ou détails)
+
+- Responsive design (mobile optimised)
 
 = Utilisation
 
