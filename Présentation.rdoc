@@ -62,7 +62,7 @@ https://codepen.io/dgca/pen/QExbKN
 * Revoir le positionnement pour les écrans de taille moyenne
 * Gestion des suppression de favoris imparfaite: manque de temps pour terminé
 * Pour supprimer un favori : choisir un film, ajouter le filmm en favori, cliquer sur le film à supprimer.
-   une suppression à la fois et obligation d'ajouter un favori avant de pouvoir supprimer
+   Une suppression à la fois et obligation d'ajouter un favori avant de pouvoir supprimer
 
 
 Trello
