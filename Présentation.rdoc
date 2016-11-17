@@ -38,4 +38,6 @@ Stockage de variables en local avec ((*localStorage*))
 = TODO :
 
 * Revoir le positionnement pour les écrans de petites tailles.
-* 
+* Animation sur la navbar
+* Redesign de la partie connexion
+*
