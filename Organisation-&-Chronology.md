@@ -43,3 +43,9 @@ Mise en place d'un trello pour la répartition des tâches
 Création d'un premier projet [V1](https://github.com/kedorev/TP2-GroupWorkflow)
 
 Puis, basculement sur ce repository en V2 avec gestion de différentes branches en fonction des tâches de chacun
+
+### Contributors
+- ngie-mp : Angie 
+- kedorev : Maxime
+- YannigSmagghe : Yannig
+- dimsand / formulitek : Dimitri
