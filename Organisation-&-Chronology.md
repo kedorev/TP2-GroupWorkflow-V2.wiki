@@ -26,6 +26,10 @@ Répartition en 2 groupes :
 
 --> MERGING DE TOUTES LES BRANCHES DE CHACUN
 
+## Jour 4
+
+- 
+
 # Communication
 
 Mise en place d'un github pour les échanges ainsi qu'un slack afin de pouvoir échanger.
