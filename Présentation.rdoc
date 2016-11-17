@@ -47,3 +47,7 @@ https://codepen.io/dgca/pen/QExbKN
 
 * Revoir le positionnement pour les écrans de taille moyenne
 * Gestion des suppression de favoris : pas eu le temps de terminé, trop long
+
+= Lien Trello
+
+https://trello.com/b/nsojYYJ4
