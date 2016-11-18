@@ -7,7 +7,7 @@ Yannig,
 Dimitri,
 Maxime
 
-== Dernière version stable : ((*originclean*))
+== Dernière version stable : ((*master*))
 
 = Thème et fonctionnaliéts
 
