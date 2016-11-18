@@ -31,6 +31,7 @@ Répartition en 2 groupes :
 - Prise en compte des retours utilisateurs (UX, UI)
 
 --> Création Trello pour voir les issues à traiter et pour le partage des tâches
+--> link : https://trello.com/b/nsojYYJ4/tpfilms
 
 # Communication
 
